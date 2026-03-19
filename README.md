@@ -1,4 +1,4 @@
-# Student Grade Spreadsheet (C)
+# Student Academic Grade Spreadsheet (C)
 
 A command-line grade management tool written in C. Loads student records from a file and provides an interactive menu to view, sort, update, and analyze grades.
 
